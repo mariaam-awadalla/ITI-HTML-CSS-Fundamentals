@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Signin Page</title>
+  <style>
+    table {
+
+      background-color: lightgray;
+      text-align: center;
+      margin: 10px auto;
+      width: 400px;
+      height: 600px;
+      border-radius: 15%;
+      margin-top: 150px;
+    }
+
+    th {
+      font: bold 17px tahoma;
+      color: white;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      border: 0;
+      outline: 0;
+      background-color: lightgray;
+      border-bottom: 2px solid black;
+      width: 75%;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus,
+    input[type="email"]:active,
+    input[type="password"]:active {
+      border-bottom: 2px solid lightskyblue;
+    }
+
+    input[type="button"] {
+      width: 250px;
+      height: 40px;
+      font: bold 15px tahoma;
+      border-radius: 10%;
+    }
+
+    input[type="button"]:hover {
+      cursor: pointer;
+      background-color: pink;
+    }
+
+
+
+    input[type="button"]:hover {
+      cursor: pointer;
+      background-color: pink;
+    }
+
+    body {
+      background-image: url('imgs/home-bcg.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      margin: 0;
+      padding: 20px;
+    }
+
+    #signup {
+      text-decoration: underline;
+    }
+
+    button {
+      background-color: dimgray;
+      border-color: dimgray;
+    }
+
+    .btnn {
+      color: blueviolet;
+      background-color: cornflowerblue;
+    }
+
+    .emoji {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <table>
+
+    <tr>
+      <th class="emoji">📧</th>
+    </tr>
+    <tr>
+      <td><input type="email" placeholder="Enter Your mail" /></td>
+    </tr>
+
+
+    <tr>
+      <th class="emoji">🔒</th>
+    </tr>
+    <tr>
+      <th>
+        <input type="password" name="pw" placeholder="Enter Your pass" />
+      </th>
+    </tr>
+
+    <tr>
+      <td>
+        <div class="login-btn">
+          <a href="products.html">🔑 Log In</a>
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>

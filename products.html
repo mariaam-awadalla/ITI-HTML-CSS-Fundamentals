@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Products Page</title>
+    <style>
+        ul {
+            background-color: #333;
+            padding: 10px 0;
+            margin: 0;
+            text-align: center;
+        }
+
+        li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        li a {
+            color: white;
+            text-decoration: none;
+            font-family: Arial;
+            font-size: 16px;
+            padding: 8px 12px;
+        }
+
+        li a:hover {
+            background-color: #555;
+        }
+
+        * {
+            margin: 0;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            padding-top: 20px;
+        }
+
+        .products-table {
+            width: 90%;
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+
+        .product-cell {
+            padding: 15px;
+            text-align: center;
+            width: 25%;
+        }
+
+        .product {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .product:hover {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-image {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+        }
+
+        .product-name {
+            font-weight: bold;
+            color: #333;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .product-details {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            z-index: 10;
+            margin-top: 10px;
+        }
+
+        .product:hover .product-details {
+            display: block;
+        }
+
+        .detail-item {
+            margin-bottom: 8px;
+            padding: 5px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .price {
+            color: #6c63ff;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="AboutUS.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <h1>Our Products</h1>
+
+    <table class="products-table">
+
+        <tr>
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p1.jpg" alt="NOTE MOBILE" class="product-image">
+                    <div class="product-name">NOTE MOBILE</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.9 inch AMOLED</div>
+                        <div class="detail-item"><strong>Storage:</strong> 128GB / 256GB</div>
+                        <div class="detail-item"><strong>RAM:</strong> 8GB</div>
+                        <div class="detail-item"><strong>Features:</strong> S-Pen, 5G, 5000mAh</div>
+                        <div class="price">Price: $799</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p2.jpg" alt="Samsung Mobile" class="product-image">
+                    <div class="product-name">Samsung Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.5 inch Super AMOLED</div>
+                        <div class="detail-item"><strong>Storage:</strong> 256GB</div>
+                        <div class="detail-item"><strong>RAM:</strong> 12GB</div>
+                        <div class="detail-item"><strong>Features:</strong> Quad camera, 120Hz, IP68</div>
+                        <div class="price">Price: $699</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p3.jpg" alt="Galaxy A72" class="product-image">
+                    <div class="product-name">Galaxy A72 Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.7 inch AMOLED Plus</div>
+                        <div class="detail-item"><strong>Storage:</strong> 128GB (expandable)</div>
+                        <div class="detail-item"><strong>RAM:</strong> 6GB</div>
+                        <div class="detail-item"><strong>Features:</strong> 90Hz, 5000mAh, 64MP camera</div>
+                        <div class="price">Price: $499</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p4.jpg" alt="Noise Cancelling Headphones" class="product-image">
+                    <div class="product-name">Noise Cancelling Headphones</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Connectivity:</strong> Bluetooth 5.0</div>
+                        <div class="detail-item"><strong>Battery:</strong> 30 hours</div>
+                        <div class="detail-item"><strong>Sound:</strong> 40mm drivers</div>
+                        <div class="detail-item"><strong>Features:</strong> Foldable, touch controls</div>
+                        <div class="price">Price: $199</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+
+        <tr>
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p5.jpg" alt="HP" class="product-image">
+                    <div class="product-name">HP Laptop</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Processor:</strong> Intel Core i7</div>
+                        <div class="detail-item"><strong>RAM:</strong> 16GB DDR4</div>
+                        <div class="detail-item"><strong>Storage:</strong> 512GB SSD</div>
+                        <div class="detail-item"><strong>Display:</strong> 15.6 inch Full HD</div>
+                        <div class="price">Price: $999</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p3.jpg" alt="Galaxy A72" class="product-image">
+                    <div class="product-name">Galaxy A72 Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.7 inch AMOLED Plus</div>
+                        <div class="detail-item"><strong>Storage:</strong> 128GB (expandable)</div>
+                        <div class="detail-item"><strong>RAM:</strong> 6GB</div>
+                        <div class="detail-item"><strong>Features:</strong> 90Hz, 5000mAh, 64MP camera</div>
+                        <div class="price">Price: $499</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p2.jpg" alt="Samsung Mobile" class="product-image">
+                    <div class="product-name">Samsung Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.5 inch Super AMOLED</div>
+                        <div class="detail-item"><strong>Storage:</strong> 256GB</div>
+                        <div class="detail-item"><strong>RAM:</strong> 12GB</div>
+                        <div class="detail-item"><strong>Features:</strong> Quad camera, 120Hz, IP68</div>
+                        <div class="price">Price: $699</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p5.jpg" alt="HP" class="product-image">
+                    <div class="product-name">HP Laptop</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Processor:</strong> Intel Core i7</div>
+                        <div class="detail-item"><strong>RAM:</strong> 16GB DDR4</div>
+                        <div class="detail-item"><strong>Storage:</strong> 512GB SSD</div>
+                        <div class="detail-item"><strong>Display:</strong> 15.6 inch Full HD</div>
+                        <div class="price">Price: $999</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+
+        <tr>
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p1.jpg" alt="NOTE MOBILE" class="product-image">
+                    <div class="product-name">NOTE MOBILE</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.9 inch AMOLED</div>
+                        <div class="detail-item"><strong>Storage:</strong> 128GB / 256GB</div>
+                        <div class="detail-item"><strong>RAM:</strong> 8GB</div>
+                        <div class="detail-item"><strong>Features:</strong> S-Pen, 5G, 5000mAh</div>
+                        <div class="price">Price: $799</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p2.jpg" alt="Samsung Mobile" class="product-image">
+                    <div class="product-name">Samsung Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.5 inch Super AMOLED</div>
+                        <div class="detail-item"><strong>Storage:</strong> 256GB</div>
+                        <div class="detail-item"><strong>RAM:</strong> 12GB</div>
+                        <div class="detail-item"><strong>Features:</strong> Quad camera, 120Hz, IP68</div>
+                        <div class="price">Price: $699</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p3.jpg" alt="Galaxy A72" class="product-image">
+                    <div class="product-name">Galaxy A72 Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.7 inch AMOLED Plus</div>
+                        <div class="detail-item"><strong>Storage:</strong> 128GB (expandable)</div>
+                        <div class="detail-item"><strong>RAM:</strong> 6GB</div>
+                        <div class="detail-item"><strong>Features:</strong> 90Hz, 5000mAh, 64MP camera</div>
+                        <div class="price">Price: $499</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p4.jpg" alt="Noise Cancelling Headphones" class="product-image">
+                    <div class="product-name">Noise Cancelling Headphones</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Connectivity:</strong> Bluetooth 5.0</div>
+                        <div class="detail-item"><strong>Battery:</strong> 30 hours</div>
+                        <div class="detail-item"><strong>Sound:</strong> 40mm drivers</div>
+                        <div class="detail-item"><strong>Features:</strong> Foldable, touch controls</div>
+                        <div class="price">Price: $199</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+
+        <tr>
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p5.jpg" alt="HP" class="product-image">
+                    <div class="product-name">HP Laptop</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Processor:</strong> Intel Core i7</div>
+                        <div class="detail-item"><strong>RAM:</strong> 16GB DDR4</div>
+                        <div class="detail-item"><strong>Storage:</strong> 512GB SSD</div>
+                        <div class="detail-item"><strong>Display:</strong> 15.6 inch Full HD</div>
+                        <div class="price">Price: $999</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p3.jpg" alt="Galaxy A72" class="product-image">
+                    <div class="product-name">Galaxy A72 Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.7 inch AMOLED Plus</div>
+                        <div class="detail-item"><strong>Storage:</strong> 128GB (expandable)</div>
+                        <div class="detail-item"><strong>RAM:</strong> 6GB</div>
+                        <div class="detail-item"><strong>Features:</strong> 90Hz, 5000mAh, 64MP camera</div>
+                        <div class="price">Price: $499</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p2.jpg" alt="Samsung Mobile" class="product-image">
+                    <div class="product-name">Samsung Mobile</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Screen:</strong> 6.5 inch Super AMOLED</div>
+                        <div class="detail-item"><strong>Storage:</strong> 256GB</div>
+                        <div class="detail-item"><strong>RAM:</strong> 12GB</div>
+                        <div class="detail-item"><strong>Features:</strong> Quad camera, 120Hz, IP68</div>
+                        <div class="price">Price: $699</div>
+                    </div>
+                </div>
+            </td>
+
+            <td class="product-cell">
+                <div class="product">
+                    <img src="imgs/p5.jpg" alt="HP" class="product-image">
+                    <div class="product-name">HP Laptop</div>
+
+                    <!--hidden info -->
+                    <div class="product-details">
+                        <div class="detail-item"><strong>Processor:</strong> Intel Core i7</div>
+                        <div class="detail-item"><strong>RAM:</strong> 16GB DDR4</div>
+                        <div class="detail-item"><strong>Storage:</strong> 512GB SSD</div>
+                        <div class="detail-item"><strong>Display:</strong> 15.6 inch Full HD</div>
+                        <div class="price">Price: $999</div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
